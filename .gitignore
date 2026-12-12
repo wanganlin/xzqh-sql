@@ -1,0 +1,7 @@
+# 抓取/生成的产物，不入库（clone 后重跑三个脚本即可再现）
+data.json
+admin_divisions.sql
+*.log
+
+node_modules/
+.DS_Store
