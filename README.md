@@ -86,4 +86,4 @@ WHERE parent_code = (SELECT code FROM admin_divisions WHERE name = '瑶海区'
 
 ## License
 
-未附带许可证，开源发布前请按需添加（如 MIT）。
+MIT
